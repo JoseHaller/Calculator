@@ -1,0 +1,64 @@
+* { box-sizing: border-box; 
+}
+.calculator{
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    padding: 16px;
+    border: 1px solid #ddd;
+
+}
+
+#keyboard{
+    display: flex;
+    width: 100%;
+}
+
+
+
+#operators{
+    display: flex;
+    width: 20%;
+    flex-direction: column;
+    gap: 6px;
+    align-items: center;
+}
+
+#numbers{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    width: 60%;
+}
+
+#specials{
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    gap: 6px;
+
+}
+
+.digit{
+    width: 30%;
+}
+
+#display{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 60px;
+    border: 2px solid gray;
+    background-color: gray;
+    padding-right: 10px;
+    font-size: x-large;
+}
+
+button{
+    height: 25px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
