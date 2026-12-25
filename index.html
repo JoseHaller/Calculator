@@ -3,39 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f5f9">
+    <link rel="icon" href="data:,">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
     <title>Calculator</title>
 </head>
 <body>
-    <h1>Calculator</h1>
-    <div class="calculator">
-        <div id="display">1221</div>
-        <div id="keyboard">
-            <div id="numbers">
-                <button class="digit">7</button>
-                <button class="digit">8</button>
-                <button class="digit">9</button>
-                <button class="digit">4</button>
-                <button class="digit">5</button>
-                <button class="digit">6</button>
-                <button class="digit">1</button>
-                <button class="digit">2</button>
-                <button class="digit">3</button>
-                <button class="digit">0</button>
+    <main class="app">
+        <header class="app-header">
+            <div class="brand-mark" aria-hidden="true">∑</div>
+            <div>
+                <p class="eyebrow">EVERYDAY MATH</p>
+                <h1>Calculator</h1>
             </div>
-            <div id="operators">
-                <button class="operator">x</button>
-                <button class="operator">÷</button>
-                <button class="operator">+</button>
-                <button class="operator">-</button>
+        </header>
+
+        <section class="calculator" aria-label="Scientific calculator">
+            <div class="display" aria-live="polite" aria-atomic="true">
+                <div id="expression" class="expression" aria-label="Expression">0</div>
+                <output id="result" class="result" aria-label="Result">0</output>
             </div>
-            <div id="specials">
-                <button id="equal">=</button>
-                <button id="delete">DEL</button>
-                <button id="clear">AC</button>
+
+            <div class="toolbar">
+                <span class="mode-label">Angle unit</span>
+                <button class="mode-toggle" type="button" data-action="toggle-angle" aria-label="Switch angle unit" aria-pressed="false">
+                    <span class="mode-option active">DEG</span>
+                    <span class="mode-option">RAD</span>
+                </button>
+                <span class="keyboard-hint">Keyboard ready</span>
             </div>
-        </div>
-    </div>
+
+            <div class="keypad" id="keyboard">
+                <div class="function-keys" aria-label="Scientific functions">
+                    <button class="key function" type="button" data-action="function" data-value="sin">sin</button>
+                    <button class="key function" type="button" data-action="function" data-value="cos">cos</button>
+                    <button class="key function" type="button" data-action="function" data-value="tan">tan</button>
+                    <button class="key function" type="button" data-action="function" data-value="sqrt">√</button>
+                    <button class="key function" type="button" data-action="function" data-value="log">log</button>
+                    <button class="key function" type="button" data-action="function" data-value="ln">ln</button>
+                    <button class="key function" type="button" data-action="constant" data-value="pi">π</button>
+                    <button class="key function" type="button" data-action="constant" data-value="e">e</button>
+                    <button class="key function" type="button" data-action="append" data-value="(">(</button>
+                    <button class="key function" type="button" data-action="append" data-value=")">)</button>
+                </div>
+
+                <div class="main-keys" aria-label="Calculator keys">
+                    <button class="key utility" type="button" data-action="clear">AC</button>
+                    <button class="key utility" type="button" data-action="append" data-value="%">%</button>
+                    <button class="key utility" type="button" data-action="append" data-value="^">xʸ</button>
+                    <button class="key utility" type="button" data-action="delete" aria-label="Delete last character">⌫</button>
+
+                    <button class="key number" type="button" data-action="digit" data-value="7">7</button>
+                    <button class="key number" type="button" data-action="digit" data-value="8">8</button>
+                    <button class="key number" type="button" data-action="digit" data-value="9">9</button>
+                    <button class="key operator" type="button" data-action="append" data-value="/">÷</button>
+
+                    <button class="key number" type="button" data-action="digit" data-value="4">4</button>
+                    <button class="key number" type="button" data-action="digit" data-value="5">5</button>
+                    <button class="key number" type="button" data-action="digit" data-value="6">6</button>
+                    <button class="key operator" type="button" data-action="append" data-value="*">×</button>
+
+                    <button class="key number" type="button" data-action="digit" data-value="1">1</button>
+                    <button class="key number" type="button" data-action="digit" data-value="2">2</button>
+                    <button class="key number" type="button" data-action="digit" data-value="3">3</button>
+                    <button class="key operator" type="button" data-action="append" data-value="-">−</button>
+
+                    <button class="key number" type="button" data-action="digit" data-value="0">0</button>
+                    <button class="key number" type="button" data-action="decimal">.</button>
+                    <button class="key operator" type="button" data-action="append" data-value="+">+</button>
+                    <button class="key equals" type="button" data-action="equals" aria-label="Calculate">=</button>
+                </div>
+            </div>
+        </section>
+        <p class="footer-note">A little clarity for your calculations.</p>
+    </main>
 </body>
 </html>

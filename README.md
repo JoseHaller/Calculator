@@ -1,38 +1,22 @@
 # Calculator
-Calculator
 
-A functional, browser-based calculator built with vanilla HTML, CSS, and JavaScript as the final project of The Odin Project Foundations course.
+A responsive scientific calculator built with vanilla HTML, CSS, and JavaScript.
 
-Features
+## Features
 
-Basic Arithmetic Operations: Supports addition (+), subtraction (-), multiplication (x), and division (÷).
+- Addition, subtraction, multiplication, division, exponents, and percentages with standard operator precedence and parentheses.
+- Sine, cosine, tangent, square root, base-10 logarithm, and natural logarithm.
+- π and e constants, with a degrees/radians toggle for trigonometric functions.
+- On-screen controls and keyboard input, including Enter to calculate, Backspace to delete, and Escape to clear.
+- Safe expression parsing without dynamic code execution, clear domain/division errors, and compact result formatting.
+- Responsive layout, visible keyboard focus, and reduced-motion support.
 
-Operation Chaining: Evaluates pairs of numbers sequentially when chaining multiple operators without pressing =.
-
-Decimal Rounding: Automatically rounds long decimal results to prevent display overflow.
-
-Error Handling: Prevents division by zero with a custom error message instead of crashing or returning Infinity.
-
-Display Controls:
-
-AC (All Clear): Resets the display and clears all stored operands and operators.
-
-DEL (Delete): Removes the last entered digit from the current operand.
-
-Smart Reset: Typing a new number immediately after pressing = starts a fresh calculation automatically.
-
-Built With
-
-HTML5: Semantic structure divided into display and keyboard blocks (#numbers, #operators, #specials).
-
-CSS3: Flexbox layout with box-sizing: border-box for aligned keys and responsive sizing.
-
-JavaScript (ES6+): DOM manipulation, event listeners, and state management.
-
-Getting Started
+## Getting Started
 
 Clone the repository:
 
+```sh
 git clone https://github.com/JoseHaller/calculator.git
+```
 
-Navigate to the project folder and open index.html in your browser.
+Navigate to the project folder and open `index.html` in your browser.
